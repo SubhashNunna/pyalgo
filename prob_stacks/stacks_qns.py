@@ -57,4 +57,4 @@ def convert_dec_int_to_binary(integer):
         bin_num += str(s.pop())
     return bin_num
 
-# print(convert_dec_int_to_binary(56))
+print(convert_dec_int_to_binary(56))
